@@ -1,0 +1,11 @@
+# Окружение и IDE
+.venv/
+venv/
+.idea/
+__pycache__/
+*.py[cod]
+*.class
+
+# Результаты запусков
+result.txt
+*.png
