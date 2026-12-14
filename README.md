@@ -12,3 +12,8 @@
 ```bash
 pip install -r requirements.txt
 python main_gui.py
+
+## Тестирование
+Для запуска автоматических тестов выполните:
+```bash
+python -m unittest discover tests
