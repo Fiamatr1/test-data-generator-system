@@ -8,12 +8,3 @@
 - Сравнение вывода решения с эталонным файлом.
 - Сохранение результатов в `result.txt` и построение графиков метрик (`matplotlib`).
 
-## Запуск
-```bash
-pip install -r requirements.txt
-python main_gui.py
-
-## Тестирование
-Для запуска автоматических тестов выполните:
-```bash
-python -m unittest discover tests
